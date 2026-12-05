@@ -41,7 +41,7 @@ Es dueño de todo lo que se entrega aparte del código.
 
 ## Oscar: diseño y full stack
 
-- [ ] **Identidad**: nombre definitivo (hoy usamos Aerarium como nombre provisional), logo y paleta.
+- [ ] **Identidad**: nombre definitivo: **Arca** ✅. Faltan logo y paleta.
 - [ ] **Landing**: problema, solución, para quién es y enlace a la demo.
 - [x] ~~Web app con 4 vistas~~: ya funciona contra Testnet (fiscalizador, ejecutor, proveedor, explorador). Falta pulir el diseño.
 - [ ] **Pulir las pantallas** con la identidad nueva.
@@ -49,7 +49,7 @@ Es dueño de todo lo que se entrega aparte del código.
 
 ## Josué Azofeifa: blockchain y líder técnico
 
-- [x] Contrato Soroban con todas las validaciones y 15 tests.
+- [x] Contrato Soroban con todas las validaciones y 19 tests.
 - [x] Desplegar en Testnet: colón de prueba (SAC), contrato y fondeo de la tesorería.
 - [x] Script de despliegue y semilla con los actores y los presupuestos de la demo.
 - [x] Web conectada al contrato (lectura, eventos por `getEvents` y transacciones firmadas).

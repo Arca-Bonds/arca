@@ -1,6 +1,6 @@
 # Tareas de Josué Azofeifa: blockchain y líder técnico
 
-- [x] Contrato Soroban con todas las validaciones (15 tests)
+- [x] Contrato Soroban con todas las validaciones (19 tests)
 - [x] Despliegue en Testnet: colón de prueba (SAC), contrato, tesorería, actores y datos de demo (`scripts/deploy-testnet.sh`)
 - [x] Web conectada al contrato: lectura, eventos e invoke firmado desde el servidor
 - [x] Reglas base de riesgo en la web
