@@ -3,7 +3,7 @@
 ## Hackathon (hasta el 8 de diciembre)
 
 ```
- Navegador ──► Next.js (Vercel) ──► Stellar RPC (Testnet) ──► Contrato Aerarium
+ Navegador ──► Next.js (Vercel) ──► Stellar RPC (Testnet) ──► Contrato de Arca
                   │   server actions firman con           │      └─ paga con SAC (CRC de prueba)
                   │   cuentas de Testnet (.env.local)     └─ getEvents ──► indexador ──► Postgres
                   │                                                       (tablas + vistas SQL)
@@ -19,7 +19,7 @@
 | Base de datos | Postgres 17 (`postgres` 4 para Node). Esquema en `apps/web/db/schema.sql` | Docker en local; Neon o Supabase gratis en la nube | 0 |
 | Riesgo | Reglas en TypeScript (`apps/web/src/lib/risk.ts`) | Dentro de la web | 0 |
 | Motor de IA (opcional) | Lo decide Joaquín. Cumple `POST /score` | Railway o Render | 0–5 USD |
-| Repo y CI | GitHub (`josueazc/aerarium`) | — | 0 |
+| Repo y CI | GitHub (`Arca-Bonds/arca`) | — | 0 |
 
 **La fuente de verdad es el contrato.** Postgres es un índice de sus eventos: el RPC público solo los guarda unos 7 días, así que el indexador los copia para tener el historial, búsquedas y reportes. Se puede borrar y reconstruir.
 
