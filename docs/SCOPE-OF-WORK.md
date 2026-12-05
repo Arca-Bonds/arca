@@ -7,7 +7,7 @@
 - **Nombre:** Arca
 - **País o capítulo:** Costa Rica
 - **¿Qué están construyendo?** Una plataforma de presupuestos programables sobre Stellar: el dinero de un fondo público o de cooperación solo puede pagarse a proveedores autorizados, contra la partida correcta y dentro del plazo. Un motor de IA marca los gastos de riesgo antes de aprobarlos y cualquier persona puede verificar cada pago en la cadena.
-- **Repo:** https://github.com/josueazc/aerarium
+- **Repo:** https://github.com/Arca-Bonds/aerarium
 
 ## 02 · El equipo
 
