@@ -42,7 +42,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <main className="mx-auto w-full max-w-6xl flex-1 px-4 py-10">{children}</main>
         <footer className="border-t border-line py-6 text-center text-xs text-muted">
           Arca · Pura Vida Hackathon 2026 ·{" "}
-          <a className="hover:text-brand" href="https://github.com/Arca-Bonds/aerarium">código abierto</a>
+          <a className="hover:text-brand" href="https://github.com/Arca-Bonds/arca">código abierto</a>
         </footer>
       </body>
     </html>

@@ -1,6 +1,6 @@
 # Arca
 
-> El código y el repo todavía usan el nombre anterior, `aerarium`.
+> El código todavía usa el nombre anterior, `aerarium` (crate del contrato, wasm y variables).
 
 **Presupuestos programables sobre Stellar.** El dinero de un fondo público o de cooperación solo puede pagarse a proveedores autorizados, contra la partida correcta y dentro del plazo. Una IA marca lo que hay que revisar y cualquier persona puede verificar cada pago en la cadena.
 
