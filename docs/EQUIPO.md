@@ -49,7 +49,7 @@ Es dueño de todo lo que se entrega aparte del código.
 
 ## Josué Azofeifa: blockchain y líder técnico
 
-- [x] Contrato Soroban con todas las validaciones y 15 tests.
+- [x] Contrato Soroban con todas las validaciones y 19 tests.
 - [x] Desplegar en Testnet: colón de prueba (SAC), contrato y fondeo de la tesorería.
 - [x] Script de despliegue y semilla con los actores y los presupuestos de la demo.
 - [x] Web conectada al contrato (lectura, eventos por `getEvents` y transacciones firmadas).
